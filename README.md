@@ -30,8 +30,13 @@ Task_3/
 ├── newrec.py
 ├── newrec2.py
 ├── requirements.txt
+├── .gitignore
+├── .env
 ├── data/
+│   ├── InternshipData.xlsx
+│   └── new_records.xlsx
 └── logs/
+    └── pipeline.log
 ```
 
 ## Setup Instructions
