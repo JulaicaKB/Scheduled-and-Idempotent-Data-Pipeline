@@ -31,7 +31,7 @@ Task_3/
 ├── newrec2.py
 ├── requirements.txt
 ├── .gitignore
-├── .env
+├── .env                        #Local only; not uploaded to GitHub
 ├── data/
 │   ├── InternshipData.xlsx
 │   └── new_records.xlsx
